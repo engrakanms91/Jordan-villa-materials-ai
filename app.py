@@ -66,7 +66,7 @@ if st.button("احصل على الاستشارة", type="primary"):
             )
             with st.spinner("جاري إعداد الاستشارة..."):
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=full_prompt,
                 )
             st.markdown("### 💡 التوصية والاستشارة")
